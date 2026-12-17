@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "name": "JARVIS Marketplace — Client",
+  "description": "Client Web officiel sans iframe du Marketplace JARVIS, connecté au catalogue et aux fiches publiques en direct.",
+  "category": "infrastructure",
+  "platforms": [
+    "web"
+  ],
+  "features": [
+    "Catalogue public en direct",
+    "Recherche et filtres",
+    "Fiches et versions",
+    "Projets GitHub",
+    "Notification de mise à jour officielle"
+  ],
+  "dependencies": [
+    "Navigateur moderne avec JavaScript, Fetch, Shadow DOM et accès HTTPS à marketplace.anakimlyonnais.ca"
+  ],
+  "permissions": [
+    "Requêtes HTTPS GET vers marketplace.anakimlyonnais.ca",
+    "Ouverture de liens officiels dans un nouvel onglet"
+  ],
+  "license": "MIT",
+  "icon": "layers",
+  "version": "v1.0.0",
+  "screenshots": [],
+  "owner": "Anakim"
+}
